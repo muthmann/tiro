@@ -109,8 +109,22 @@ import Testing
         #expect(inst.status(of: .openCode) == .installed(shared, upToDate: true))
         #expect(inst.status(of: .antigravity) == .notInstalled)
         #expect(inst.sharing(.codex, among: AgentTool.all).map(\.id) == ["opencode", "gemini"])
+        #expect(inst.sharing(.antigravity, among: AgentTool.all).isEmpty)
         try inst.install(for: .antigravity)
         #expect(home.exists(".gemini/config/skills/tiro-meetings/SKILL.md"))
+    }
+
+    /// OpenCode findet die Claude-Code-Kopie: „geteilt“ richtet sich nach dem echten Ordner.
+    @Test func sharingFollowsActualFolder() throws {
+        let home = try FakeHome()
+        let inst = installer(home)
+        try inst.install(for: .claudeCode)
+        #expect(inst.status(of: .openCode)
+            == .installed(home.url.appendingPathComponent(".claude/skills/tiro-meetings"), upToDate: true))
+        #expect(inst.sharing(.claudeCode, among: AgentTool.all).map(\.id) == ["opencode"])
+        #expect(inst.sharing(.openCode, among: AgentTool.all).map(\.id) == ["claude"])
+        // Codex würde nach ~/.agents/skills installieren: erreicht zusätzlich nur Gemini CLI.
+        #expect(inst.sharing(.codex, among: AgentTool.all).map(\.id) == ["gemini"])
     }
 
     @Test func skillFrontmatterFollowsSpec() throws {

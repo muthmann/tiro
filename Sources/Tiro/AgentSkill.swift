@@ -248,7 +248,24 @@ struct SkillInstaller {
 
     /// Andere Agenten, die denselben Installationsort lesen (Hinweis „gilt auch für …“).
     func sharing(_ tool: AgentTool, among tools: [AgentTool]) -> [AgentTool] {
-        tools.filter { $0.id != tool.id && $0.skillDirs.contains(tool.installDir) }
+        switch status(of: tool) {
+        case let .installed(folder, _), let .foreign(folder):
+            // Der Ordner, in dem der Skill tatsächlich liegt – nicht zwingend `installDir`
+            // (OpenCode findet z. B. auch die Kopie in ~/.claude/skills).
+            let dir = relativePath(folder.deletingLastPathComponent())
+            return tools.filter { $0.id != tool.id && $0.skillDirs.contains(dir) }
+        case .notInstalled:
+            // Wen eine Installation zusätzlich erreicht – ohne die, die den Skill schon haben.
+            return tools.filter {
+                $0.id != tool.id && $0.skillDirs.contains(tool.installDir) && status(of: $0) == .notInstalled
+            }
+        }
+    }
+
+    /// Pfad relativ zum Home-Ordner (`.claude/skills`), wie in `AgentTool.skillDirs`.
+    private func relativePath(_ url: URL) -> String {
+        let p = url.standardizedFileURL.path, h = home.standardizedFileURL.path
+        return p.hasPrefix(h + "/") ? String(p.dropFirst(h.count + 1)) : p
     }
 
     /// Installieren oder aktualisieren. Gibt den Skill-Ordner zurück.

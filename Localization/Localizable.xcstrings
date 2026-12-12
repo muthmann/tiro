@@ -719,6 +719,26 @@
         }
       }
     },
+    "also installs for %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "installiert auch für %@"
+          }
+        }
+      }
+    },
+    "also used by %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "auch genutzt von %@"
+          }
+        }
+      }
+    },
     "automatic (or e.g. en)" : {
       "localizations" : {
         "de" : {
@@ -3865,16 +3885,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Einstellungen … (⌘,)"
-          }
-        }
-      }
-    },
-    "shared with %@" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "gemeinsam mit %@"
           }
         }
       }

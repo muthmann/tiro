@@ -310,8 +310,12 @@ final class AgentIntegrationModel: ObservableObject {
         case let .foreign(url):
             return String(localized: "own version present · \(installer.display(url)) – Tiro doesn't change it")
         }
-        let shared = installer.sharing(tool, among: detectedTools)
-        if !shared.isEmpty { text += " · " + String(localized: "shared with \(shared.map(\.name).joined(separator: ", "))") }
+        let shared = installer.sharing(tool, among: detectedTools).map(\.name).joined(separator: ", ")
+        if !shared.isEmpty {
+            text += " · " + (status == .notInstalled
+                ? String(localized: "also installs for \(shared)")
+                : String(localized: "also used by \(shared)"))
+        }
         return text
     }
 
