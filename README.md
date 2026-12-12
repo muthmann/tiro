@@ -225,7 +225,7 @@ Tiro has no account, no analytics and no telemetry. Data leaves your Mac only as
 | Release check and engine download | Only with the local engine | When you open its settings, click **Check**, **Install** or **Update** | GitHub (sees your IP address) |
 | Model downloads | Only with the local engine | Before the first transcription or when you click **Download** | The model's source, usually Hugging Face or GitHub (sees your IP address) |
 | Transcript text, title, speaker names | Only if AI is enabled | After the transcript, or when you click Summarize/Regenerate | The language model you configured: stays local with Ollama/LM Studio, otherwise the cloud provider |
-| Update check | Release builds only | Once a day, or on request | The update feed host (sees your IP address and app version) |
+| Update check | Release builds only | Once a day, or on request | GitHub (sees your IP address and app version) |
 | Transcripts read by agents | Depends on the agent | When you ask the agent | Whatever model provider your agent uses |
 | Output of your custom command | Depends on your command | After each transcript | Wherever your command sends it |
 | API keys | Only to their own service | With each request | That service |
@@ -276,7 +276,7 @@ swift test           # unit tests (parsing, chunking, CLI, AI, agent installer, 
 open dist/Tiro.app
 ```
 
-- **Configuration:** `app.env` (checked in, no secrets) defines the app name, bundle ID, minimum macOS version and the Sparkle public key. If you distribute a fork, change `BUNDLE_ID` (and `TiroCLI.fallbackDefaultsDomain`, which must match) and use your own Sparkle key. An optional, git-ignored `release.env` holds release settings; without it you get a local build with no update checks.
+- **Configuration:** `app.env` (checked in, no secrets) defines the app name, bundle ID, minimum macOS version, the Sparkle public key and the GitHub repository that serves updates (`GITHUB_REPO`). If you distribute a fork, change `BUNDLE_ID` (and `TiroCLI.fallbackDefaultsDomain`, which must match), `GITHUB_REPO` and use your own Sparkle key. `./build.sh` builds without update checks; `./release.sh` turns them on (`ENABLE_UPDATES=1`). An optional, git-ignored `release.env` holds local release settings such as the signing identity.
 - **Signing:** without a signing identity `build.sh` signs ad hoc, and macOS then resets the granted permissions with every new build. To keep them, create a stable self-signed identity with `scripts/create-signing-cert.sh` and set `SIGN_IDENTITY` in `release.env`.
 - **Localization:** all UI text lives in the String Catalog `Localization/Localizable.xcstrings`; English is the development language (the English text in the code is the key). After changing UI text, run `scripts/sync-strings.sh` to add new keys, then add the translations (in Xcode or by editing the JSON). `swift test` fails while a translation is missing.
 - **Adding a language:** add its translations to the catalog, add the language code to `LOCALIZATIONS` in `build.sh`, and add an `InfoPlist.strings` block there for the permission texts.

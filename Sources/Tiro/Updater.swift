@@ -3,10 +3,9 @@ import Sparkle
 
 /// Auto-Updates über Sparkle.
 ///
-/// Feed-URL (`SUFeedURL`), öffentlicher EdDSA-Schlüssel (`SUPublicEDKey`) und ggf. der
-/// Lese-Token für die private GitLab-Package-Registry (`TiroUpdateAuthorization`) schreibt
-/// `build.sh` in die Info.plist. Fehlt die Feed-URL (lokaler Entwickler-Build ohne
-/// `release.env`), bleibt der Updater aus – dann gibt es keine Fehlermeldungen.
+/// Feed-URL (`SUFeedURL`, Appcast des neuesten GitHub-Releases) und öffentlichen
+/// EdDSA-Schlüssel (`SUPublicEDKey`) schreibt `build.sh` nur in Release-Builds in die
+/// Info.plist. Fehlen sie (lokaler Build), bleibt der Updater aus – ohne Fehlermeldungen.
 @MainActor
 final class Updater: ObservableObject {
     static let shared = Updater()
@@ -28,10 +27,6 @@ final class Updater: ObservableObject {
         }
         let controller = SPUStandardUpdaterController(
             startingUpdater: false, updaterDelegate: nil, userDriverDelegate: nil)
-        // Private Registry: Sparkle schickt diese Header bei Appcast, Release-Notes und Download mit.
-        if let auth = info["TiroUpdateAuthorization"] as? String, !auth.isEmpty {
-            controller.updater.httpHeaders = ["Authorization": auth]
-        }
         controller.startUpdater()
         self.controller = controller
         Log.info(.updater, "Updates an: \(feed)")

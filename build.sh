@@ -3,7 +3,7 @@
 # Bundle + Info.plist + Sparkle.framework + Signierung.
 #
 # Konfiguration: app.env (eingecheckt) und optional release.env (gitignored, s. release.env.example).
-# Ohne release.env entsteht ein lokaler Build ohne Auto-Updates, ad-hoc signiert.
+# Ohne release.env entsteht ein ad-hoc signierter Build; Auto-Updates nur mit ENABLE_UPDATES=1.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -60,26 +60,21 @@ rm -rf "$APP/Contents/Frameworks/Sparkle.framework/XPCServices" \
        "$APP/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices"
 install_name_tool -add_rpath "@executable_path/../Frameworks" "$APP/Contents/MacOS/$EXECUTABLE"
 
-# Update-Feed in der (privaten) GitLab-Package-Registry – nur wenn konfiguriert.
+# Update-Feed: Appcast des neuesten GitHub-Releases. Nur für Release-Builds (release.sh setzt
+# ENABLE_UPDATES=1), damit selbst gebaute Apps sich nicht durch die offizielle ersetzen.
 UPDATE_KEYS=""
-if [ -n "${GITLAB_URL:-}" ] && [ -n "${GITLAB_PROJECT_ID:-}" ]; then
-	FEED_URL="${GITLAB_URL%/}/api/v4/projects/$GITLAB_PROJECT_ID/packages/generic/$APP_NAME/feed/appcast.xml"
+if [ "${ENABLE_UPDATES:-0}" = "1" ]; then
+	[ -n "${GITHUB_REPO:-}" ] || { echo "Fehler: GITHUB_REPO fehlt in app.env" >&2; exit 1; }
+	FEED_URL="https://github.com/$GITHUB_REPO/releases/latest/download/appcast.xml"
 	UPDATE_KEYS="	<key>SUFeedURL</key>
 	<string>$FEED_URL</string>
 	<key>SUPublicEDKey</key>
 	<string>$SPARKLE_PUBLIC_KEY</string>
 	<key>SUEnableAutomaticChecks</key>
 	<true/>"
-	if [ -n "${UPDATE_TOKEN:-}" ]; then
-		AUTH="Basic $(printf '%s:%s' "$UPDATE_TOKEN_USER" "$UPDATE_TOKEN" | base64)"
-		UPDATE_KEYS="$UPDATE_KEYS
-	<!-- Lese-Token (read_package_registry) für die private Registry -->
-	<key>TiroUpdateAuthorization</key>
-	<string>$AUTH</string>"
-	fi
 	echo "→ Updates: $FEED_URL"
 else
-	echo "→ Updates: aus (keine release.env mit GITLAB_URL/GITLAB_PROJECT_ID)"
+	echo "→ Updates: aus (nur mit ENABLE_UPDATES=1, z. B. über release.sh)"
 fi
 
 cat > "$APP/Contents/Info.plist" <<PLIST
