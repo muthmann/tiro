@@ -1,0 +1,15 @@
+#import "TiroObjC.h"
+
+BOOL TiroCatchException(NS_NOESCAPE void (^block)(void), NSError * _Nullable * _Nullable error) {
+    @try {
+        block();
+        return YES;
+    } @catch (NSException *exception) {
+        if (error) {
+            NSString *reason = exception.reason ?: exception.name;
+            *error = [NSError errorWithDomain:@"TiroObjCException" code:1
+                                     userInfo:@{NSLocalizedDescriptionKey: reason}];
+        }
+        return NO;
+    }
+}

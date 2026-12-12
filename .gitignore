@@ -1,0 +1,16 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+*.xcodeproj/xcuserdata/
+
+# Interne Notizen/Recherche – nicht ins Repo
+docs/
+
+# Lokale Secrets/Konfiguration
+.env
+.env.*
+*.p12
+*.mobileprovision
+.claude/settings.local.json
+release.env

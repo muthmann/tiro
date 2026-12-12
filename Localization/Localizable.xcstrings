@@ -1,0 +1,5422 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "$1  transcript as Markdown (.md)\n$2  transcript as JSON (words, speakers, times)\nTIRO_TITLE, TIRO_SESSION, TIRO_AUDIO,\nTIRO_TRANSCRIPT_MD, TIRO_TRANSCRIPT_JSON" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "$1  Transkript als Markdown (.md)\n$2  Transkript als JSON (Wörter, Sprecher, Zeiten)\nTIRO_TITLE, TIRO_SESSION, TIRO_AUDIO,\nTIRO_TRANSCRIPT_MD, TIRO_TRANSCRIPT_JSON"
+          }
+        }
+      }
+    },
+    "%@\n\nClick: transcription settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@\n\nKlick: Transkriptions-Einstellungen"
+          }
+        }
+      }
+    },
+    "%@\n%@\nClick: open in Finder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@\n%@\nKlick: im Finder öffnen"
+          }
+        }
+      }
+    },
+    "%@\nClick: show in Finder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@\nKlick: im Finder zeigen"
+          }
+        }
+      }
+    },
+    "%@ (local)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (lokal)"
+          }
+        }
+      }
+    },
+    "%@ (me)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (ich)"
+          }
+        }
+      }
+    },
+    "%@ (not downloaded)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (nicht geladen)"
+          }
+        }
+      }
+    },
+    "%@ (unknown)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (unbekannt)"
+          }
+        }
+      }
+    },
+    "%@ doesn't belong to Tiro – leaving it unchanged." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ gehört nicht Tiro – bleibt unverändert."
+          }
+        }
+      }
+    },
+    "%@ in %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ in %@"
+          }
+        }
+      }
+    },
+    "%@ missing in the archive" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ fehlt im Archiv"
+          }
+        }
+      }
+    },
+    "%@ open – no meeting" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ geöffnet – kein Meeting"
+          }
+        }
+      }
+    },
+    "%@ provides no voice embeddings. Names via the microphone and by hand; with your own server (TitaNet), Tiro recognizes people by their voice." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ liefert keine Stimm-Embeddings. Namen über das Mikrofon und von Hand; mit dem eigenen Server (TitaNet) erkennt Tiro Personen an der Stimme."
+          }
+        }
+      }
+    },
+    "%@ provides no voice embeddings: voice recognition isn't available with this provider – names only via the microphone and by hand." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ liefert keine Stimm-Embeddings: Die Stimmerkennung ist mit diesem Anbieter nicht verfügbar – Namen nur über das Mikrofon und von Hand."
+          }
+        }
+      }
+    },
+    "%@ rejects the API key" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ lehnt den API-Key ab"
+          }
+        }
+      }
+    },
+    "%@ rejects the API key." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ lehnt den API-Key ab."
+          }
+        }
+      }
+    },
+    "%@ unreachable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ nicht erreichbar"
+          }
+        }
+      }
+    },
+    "%@ wasn't installed by Tiro – Tiro doesn't change it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ wurde nicht von Tiro installiert – Tiro ändert daran nichts."
+          }
+        }
+      }
+    },
+    "%@ – retrying every %lld min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ – neuer Versuch alle %lld min"
+          }
+        }
+      }
+    },
+    "%@: %@. Recordings are kept and transcribed later." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@. Aufnahmen bleiben erhalten und werden später transkribiert."
+          }
+        }
+      }
+    },
+    "%@: API key valid." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: API-Key gültig."
+          }
+        }
+      }
+    },
+    "%@: invalid API key" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: API-Key ungültig"
+          }
+        }
+      }
+    },
+    "%@: meeting starting …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: Meeting startet …"
+          }
+        }
+      }
+    },
+    "%lld invited" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld eingeladen"
+          }
+        }
+      }
+    },
+    "%lld models missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Modelle fehlen"
+          }
+        }
+      }
+    },
+    "%lld open" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld offen"
+          }
+        }
+      }
+    },
+    "%lld recognized by voice" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld an der Stimme erkannt"
+          }
+        }
+      }
+    },
+    "%lld sessions without transcript" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Session ohne Transkript"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Sessions ohne Transkript"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld session without transcript"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld sessions without transcript"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld speakers" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Sprecher"
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld speaker"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld speakers"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "+ %lld more in the large window" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "+ %lld weiterer im großen Fenster"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "+ %lld weitere im großen Fenster"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "+ %lld more in the large window"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "+ %lld more in the large window"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "_Invited (calendar): %@_" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "_Eingeladen (Kalender): %@_"
+          }
+        }
+      }
+    },
+    "_Language: %@_" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "_Sprache: %@_"
+          }
+        }
+      }
+    },
+    "_Session: %@ · Source: %@_" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "_Session: %@ · Quelle: %@_"
+          }
+        }
+      }
+    },
+    "_Speakers: %@_" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "_Sprecher: %@_"
+          }
+        }
+      }
+    },
+    "Accept the names recognized by voice" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An der Stimme erkannte Namen übernehmen"
+          }
+        }
+      }
+    },
+    "Accept the recognized names – the voices are learned in the profiles" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erkannte Namen übernehmen – die Stimmen werden im Profil gelernt"
+          }
+        }
+      }
+    },
+    "Advanced" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erweitert"
+          }
+        }
+      }
+    },
+    "after %lld days" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "nach %lld Tag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "nach %lld Tagen"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "after %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "after %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "After that, the tiro command in Terminal runs Tiro." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danach ruft tiro im Terminal Tiro auf."
+          }
+        }
+      }
+    },
+    "After the meeting, Tiro sends the recording to a NeMo-Speech.cpp server (OpenAI-compatible API, with speaker diarization). If it runs on your computer or in your own network, no audio leaves your infrastructure. If it's unreachable, recordings are kept and transcribed later. The API key is stored in the keychain." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach dem Meeting schickt Tiro die Aufnahme an einen NeMo-Speech.cpp-Server (OpenAI-kompatible Schnittstelle, mit Sprechertrennung). Läuft er auf deinem Rechner oder im eigenen Netz, verlässt kein Audio deine Infrastruktur. Ist er nicht erreichbar, bleiben die Aufnahmen erhalten und werden später transkribiert. Der API-Key liegt im Schlüsselbund."
+          }
+        }
+      }
+    },
+    "After the transcript: custom command" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach dem Transkript: eigener Befehl"
+          }
+        }
+      }
+    },
+    "Agents" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenten"
+          }
+        }
+      }
+    },
+    "Aggregate device failed (OSStatus %@)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggregat-Gerät fehlgeschlagen (OSStatus %@)."
+          }
+        }
+      }
+    },
+    "AI" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KI"
+          }
+        }
+      }
+    },
+    "AI summary failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KI-Zusammenfassung fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "AI title failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KI-Titel fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "AI-generated" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KI-generiert"
+          }
+        }
+      }
+    },
+    "Already there: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dort liegt bereits: %@"
+          }
+        }
+      }
+    },
+    "Also record browser meetings automatically" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auch Browser-Meetings automatisch aufnehmen"
+          }
+        }
+      }
+    },
+    "Analyze voices" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmen analysieren"
+          }
+        }
+      }
+    },
+    "Analyzing voices failed: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmen analysieren fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "Analyzing voices …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmen werden analysiert …"
+          }
+        }
+      }
+    },
+    "API" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnittstelle"
+          }
+        }
+      }
+    },
+    "API key" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API-Key"
+          }
+        }
+      }
+    },
+    "API key invalid or without permission (%@, HTTP %lld)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API-Key ungültig oder ohne Berechtigung (%@, HTTP %lld)."
+          }
+        }
+      }
+    },
+    "API key not checked yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API-Key noch nicht geprüft."
+          }
+        }
+      }
+    },
+    "Applies from the next recording. Only the meeting.wav of fully transcribed meetings is deleted (moved to the Trash) – transcripts and voice profiles stay, but audio samples no longer play afterwards." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gilt ab der nächsten Aufnahme. Gelöscht wird nur die meeting.wav fertig transkribierter Meetings (in den Papierkorb) – Transkripte und Stimmprofile bleiben, Hörproben gehen danach nicht mehr."
+          }
+        }
+      }
+    },
+    "Assign speakers – %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprecher zuordnen – %@"
+          }
+        }
+      }
+    },
+    "Audio saved – retrying in %lld min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio gesichert – neuer Versuch in %lld min"
+          }
+        }
+      }
+    },
+    "Auto-record" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto-Aufnahme"
+          }
+        }
+      }
+    },
+    "Automatic" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch"
+          }
+        }
+      }
+    },
+    "automatic (or e.g. en)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "automatisch (oder z. B. de)"
+          }
+        }
+      }
+    },
+    "Automatic: as soon as the microphone and the app's audio are running in Webex, Teams or Zoom, recording starts and ends with the meeting. Start in-person conversations from the menu with “Record conversation”. The calendar provides the title and the invitees as name suggestions." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch: Sobald in Webex, Teams oder Zoom Mikrofon und Ton der App laufen, startet die Aufnahme und endet mit dem Meeting. Gespräche vor Ort startest du im Menü mit „Gespräch aufnehmen“. Der Kalender liefert den Titel und die Eingeladenen als Namensvorschläge."
+          }
+        }
+      }
+    },
+    "Automation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automation"
+          }
+        }
+      }
+    },
+    "Base URL" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basis-URL"
+          }
+        }
+      }
+    },
+    "Calendar access denied – System Settings → Privacy & Security → Calendars." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalenderzugriff abgelehnt – Systemeinstellungen → Datenschutz & Sicherheit → Kalender."
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        }
+      }
+    },
+    "Capabilities" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fähigkeiten"
+          }
+        }
+      }
+    },
+    "Check" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfen"
+          }
+        }
+      }
+    },
+    "Check for Updates …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Updates suchen …"
+          }
+        }
+      }
+    },
+    "Check for updates …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Updates suchen …"
+          }
+        }
+      }
+    },
+    "Check loads the list" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfen lädt die Liste"
+          }
+        }
+      }
+    },
+    "Checking API key." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API-Key wird geprüft."
+          }
+        }
+      }
+    },
+    "Checking download …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download wird geprüft …"
+          }
+        }
+      }
+    },
+    "Checking engine …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine wird geprüft …"
+          }
+        }
+      }
+    },
+    "Checking server." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server wird gerade geprüft."
+          }
+        }
+      }
+    },
+    "Checking the local engine." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokale Engine wird geprüft."
+          }
+        }
+      }
+    },
+    "checking …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "prüfe …"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auswählen"
+          }
+        }
+      }
+    },
+    "Choose a GGUF model file for %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GGUF-Modelldatei für %@ wählen"
+          }
+        }
+      }
+    },
+    "Choose a location for %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speicherort für %@ wählen"
+          }
+        }
+      }
+    },
+    "Choose a transcript: the .json with the same name as the .md (not meta.json)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript wählen: die .json mit demselben Namen wie die .md (nicht meta.json)"
+          }
+        }
+      }
+    },
+    "Choose another meeting – e.g. to name speakers after a follow-up meeting" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anderes Meeting wählen – z. B. um nach einem Folgetermin noch Sprecher zu benennen"
+          }
+        }
+      }
+    },
+    "Choose folder …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner wählen …"
+          }
+        }
+      }
+    },
+    "choose from the list" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aus der Liste wählen"
+          }
+        }
+      }
+    },
+    "Choose model" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell wählen"
+          }
+        }
+      }
+    },
+    "Choose the nemo-speech program" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programm nemo-speech wählen"
+          }
+        }
+      }
+    },
+    "Click “Check” first – then the provider's models appear here" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erst „Prüfen“ – dann stehen hier die Modelle des Anbieters"
+          }
+        }
+      }
+    },
+    "Click: play from this point" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klick: ab dieser Stelle abspielen"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen"
+          }
+        }
+      }
+    },
+    "Command" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehl"
+          }
+        }
+      }
+    },
+    "Command after the transcript failed (exit %d)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehl nach dem Transkript fehlgeschlagen (Exit %d)"
+          }
+        }
+      }
+    },
+    "Command line" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kommandozeile"
+          }
+        }
+      }
+    },
+    "Compute voice profiles for this older transcript: learn named speakers, recognize unnamed ones" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmprofile für dieses ältere Transkript berechnen: benannte Sprecher lernen, unbenannte erkennen"
+          }
+        }
+      }
+    },
+    "condensing notes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notizen verdichten"
+          }
+        }
+      }
+    },
+    "Confirm all" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle bestätigen"
+          }
+        }
+      }
+    },
+    "Confirm the name – the voice is then learned in the profile" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name bestätigen – die Stimme wird dann im Profil gelernt"
+          }
+        }
+      }
+    },
+    "connected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "verbunden"
+          }
+        }
+      }
+    },
+    "Connected · %lld models" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Verbunden · %lld Modell"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Verbunden · %lld Modelle"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Connected · %lld model"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Connected · %lld models"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Connected · model “%@” not in the list (%lld available)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbunden · Modell „%@“ nicht in der Liste (%lld verfügbar)"
+          }
+        }
+      }
+    },
+    "Connected, but no chat model available" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbunden, aber kein Chat-Modell verfügbar"
+          }
+        }
+      }
+    },
+    "Connected, but no model installed (in Terminal: ollama pull <model>)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbunden, aber kein Modell installiert (im Terminal: ollama pull <modell>)"
+          }
+        }
+      }
+    },
+    "Content and names from the meeting thus leave your computer – only use this if it's allowed for your meetings. The API key is stored in the keychain." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inhalte und Namen aus dem Meeting verlassen damit deinen Rechner – nur nutzen, wenn das für deine Meetings erlaubt ist. Der API-Key liegt im Schlüsselbund."
+          }
+        }
+      }
+    },
+    "Context" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontext"
+          }
+        }
+      }
+    },
+    "Conversation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespräch"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieren"
+          }
+        }
+      }
+    },
+    "Copy summary (Markdown)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung (Markdown) kopieren"
+          }
+        }
+      }
+    },
+    "Couldn't check the releases: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Releases konnten nicht geprüft werden: %@"
+          }
+        }
+      }
+    },
+    "Couldn't check your shell's PATH. If Terminal doesn't find tiro, run this line once:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PATH deiner Shell ließ sich nicht prüfen. Findet das Terminal tiro nicht, diese Zeile einmal ausführen:"
+          }
+        }
+      }
+    },
+    "Couldn't create a temporary file for the upload." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temp-Datei für Upload nicht anlegbar."
+          }
+        }
+      }
+    },
+    "Couldn't create meeting.wav: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "meeting.wav nicht anlegbar: %@"
+          }
+        }
+      }
+    },
+    "Couldn't create the part WAV: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teil-WAV nicht anlegbar: %@"
+          }
+        }
+      }
+    },
+    "Couldn't create the recording folder (%@): %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme-Ordner nicht anlegbar (%@): %@"
+          }
+        }
+      }
+    },
+    "Couldn't start the command after the transcript: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehl nach dem Transkript nicht startbar: %@"
+          }
+        }
+      }
+    },
+    "Couldn't unpack the engine: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine konnte nicht entpackt werden: %@"
+          }
+        }
+      }
+    },
+    "Create a summary with action items" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung mit Aufgaben erstellen"
+          }
+        }
+      }
+    },
+    "Create a summary – tip: name all speakers first so the action items have names" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung erstellen – Tipp: vorher alle Sprecher benennen, damit die Aufgaben Namen haben"
+          }
+        }
+      }
+    },
+    "Create summary automatically" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung automatisch erstellen"
+          }
+        }
+      }
+    },
+    "Create the summary again with the current names (replaces the existing one)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung mit den aktuellen Namen neu erstellen (ersetzt die bisherige)"
+          }
+        }
+      }
+    },
+    "Created automatically" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch erstellt"
+          }
+        }
+      }
+    },
+    "Creates a link in ~/.local/bin that points to Tiro – without the link, the full path works too: %@ help" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legt einen Link in ~/.local/bin an, der auf Tiro zeigt – ohne Link geht es auch mit dem vollen Pfad: %@ help"
+          }
+        }
+      }
+    },
+    "Creating summary (%@) …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung wird erstellt (%@) …"
+          }
+        }
+      }
+    },
+    "Creating summary …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung wird erstellt …"
+          }
+        }
+      }
+    },
+    "Creating the tap failed (OSStatus %@) – permission granted?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap-Erstellung fehlgeschlagen (OSStatus %@) – Berechtigung erteilt?"
+          }
+        }
+      }
+    },
+    "Custom URL" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigene URL"
+          }
+        }
+      }
+    },
+    "Cut" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausschneiden"
+          }
+        }
+      }
+    },
+    "Deepgram API key" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deepgram-API-Key"
+          }
+        }
+      }
+    },
+    "Default (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard (%@)"
+          }
+        }
+      }
+    },
+    "default of the pipeline" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard der Pipeline"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löschen"
+          }
+        }
+      }
+    },
+    "Delete all voice profiles …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Stimmprofile löschen …"
+          }
+        }
+      }
+    },
+    "Delete all voice profiles?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Stimmprofile löschen?"
+          }
+        }
+      }
+    },
+    "Delete model %@?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell %@ löschen?"
+          }
+        }
+      }
+    },
+    "Delete recordings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahmen löschen"
+          }
+        }
+      }
+    },
+    "Delete the name and voice profile. Transcripts stay unchanged." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name und Stimmprofil löschen. Transkripte bleiben unverändert."
+          }
+        }
+      }
+    },
+    "Detected automatically: mostly speaks while your microphone is loud" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch erkannt: spricht überwiegend, wenn dein Mikrofon laut ist"
+          }
+        }
+      }
+    },
+    "Download" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laden"
+          }
+        }
+      }
+    },
+    "downloaded" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "geladen"
+          }
+        }
+      }
+    },
+    "downloaded engine" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "geladene Engine"
+          }
+        }
+      }
+    },
+    "Downloading %@ …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ wird geladen …"
+          }
+        }
+      }
+    },
+    "Downloading model %@ (%lld %%) …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell %@ wird geladen (%lld %%) …"
+          }
+        }
+      }
+    },
+    "Downloading model %@ …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell %@ wird geladen …"
+          }
+        }
+      }
+    },
+    "Downloading: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird geladen: %@"
+          }
+        }
+      }
+    },
+    "Downloading: %@ of %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird geladen: %@ von %@"
+          }
+        }
+      }
+    },
+    "Downloads the engine (%@) from GitHub (%@), checks it and installs it to %@. Models are downloaded separately." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lädt die Engine (%@) von GitHub (%@), prüft sie und installiert sie nach %@. Modelle werden getrennt geladen."
+          }
+        }
+      }
+    },
+    "e.g. Jane Doe" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "z. B. Mika Muster"
+          }
+        }
+      }
+    },
+    "e.g. ~/bin/summarize.sh" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "z. B. ~/bin/zusammenfassen.sh"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit prompts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prompts bearbeiten"
+          }
+        }
+      }
+    },
+    "Empty reply from the model" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leere Antwort des Modells"
+          }
+        }
+      }
+    },
+    "Engine" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine"
+          }
+        }
+      }
+    },
+    "Engine versions installed by Tiro and the link “current”" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von Tiro installierte Engine-Versionen und der Link „current“"
+          }
+        }
+      }
+    },
+    "error" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehler"
+          }
+        }
+      }
+    },
+    "expected exactly one folder in the archive" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "genau ein Ordner im Archiv erwartet"
+          }
+        }
+      }
+    },
+    "file %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datei %@"
+          }
+        }
+      }
+    },
+    "Filter speaker echo (beta)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lautsprecher-Echo filtern (Beta)"
+          }
+        }
+      }
+    },
+    "final summary" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung"
+          }
+        }
+      }
+    },
+    "Final transcription in progress" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finale Transkription läuft"
+          }
+        }
+      }
+    },
+    "Final transcripts as <session>.md/.json" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finale Transkripte als <Session>.md/.json"
+          }
+        }
+      }
+    },
+    "folder %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner %@"
+          }
+        }
+      }
+    },
+    "Folder not writable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner nicht beschreibbar"
+          }
+        }
+      }
+    },
+    "For in-person conversations or meetings Tiro doesn't detect: records your microphone (and the audio of open meeting apps) until you stop." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für Gespräche vor Ort oder Meetings, die Tiro nicht erkennt: nimmt dein Mikrofon (und den Ton offener Meeting-Apps) auf, bis du stoppst."
+          }
+        }
+      }
+    },
+    "From calendar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus dem Kalender"
+          }
+        }
+      }
+    },
+    "From calendar: %lld attendees as name suggestions" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Aus dem Kalender: %lld Teilnehmer als Namensvorschlag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Aus dem Kalender: %lld Teilnehmer als Namensvorschläge"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "From calendar: %lld attendee as name suggestion"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "From calendar: %lld attendees as name suggestions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allgemein"
+          }
+        }
+      }
+    },
+    "GitHub limits requests without an account – please try again after %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub begrenzt Anfragen ohne Konto – bitte nach %@ erneut versuchen."
+          }
+        }
+      }
+    },
+    "GitHub limits requests without an account – please try again later." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub begrenzt Anfragen ohne Konto – bitte später erneut versuchen."
+          }
+        }
+      }
+    },
+    "GitHub repository (owner/name) whose releases provide the engine for macOS" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub-Repository (Besitzer/Name), dessen Releases die Engine für macOS liefern"
+          }
+        }
+      }
+    },
+    "Given to the speaker who talks most while your microphone is louder than the others' audio – reliable with headphones. In in-person conversations, Tiro recognizes you by your voice (People)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bekommt der Sprecher, der überwiegend spricht, während dein Mikrofon lauter ist als der Ton der anderen – zuverlässig mit Kopfhörern. Bei Gesprächen vor Ort erkennt Tiro dich an der Stimme (Personen)."
+          }
+        }
+      }
+    },
+    "Hide Tiro" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro ausblenden"
+          }
+        }
+      }
+    },
+    "If $1, $2 or $TIRO_… don't appear in the command, Tiro appends both paths. Example: cp \"$1\" ~/Notes/Meetings/" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kommen $1, $2 oder $TIRO_… im Befehl nicht vor, hängt Tiro die beiden Pfade an. Beispiel: cp \"$1\" ~/Notizen/Meetings/"
+          }
+        }
+      }
+    },
+    "in the session folder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "im Session-Ordner"
+          }
+        }
+      }
+    },
+    "in-person conversation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespräch vor Ort"
+          }
+        }
+      }
+    },
+    "Install" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installieren"
+          }
+        }
+      }
+    },
+    "Install the engine to see and download models." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installiere die Engine, um Modelle zu sehen und zu laden."
+          }
+        }
+      }
+    },
+    "installed (Tiro) · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "installiert (Tiro) · %@"
+          }
+        }
+      }
+    },
+    "installed · ~/.local/bin/tiro" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "installiert · ~/.local/bin/tiro"
+          }
+        }
+      }
+    },
+    "invalid API key" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API-Key ungültig"
+          }
+        }
+      }
+    },
+    "Invalid release source “%@” (expected: owner/repository)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ungültige Release-Quelle „%@“ (erwartet: Besitzer/Repository)."
+          }
+        }
+      }
+    },
+    "Invalid server response." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ungültige Server-Antwort."
+          }
+        }
+      }
+    },
+    "Invalid server URL" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server-URL ungültig"
+          }
+        }
+      }
+    },
+    "Invalid server URL." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server-URL ungültig."
+          }
+        }
+      }
+    },
+    "IO proc failed (OSStatus %@)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IO-Proc fehlgeschlagen (OSStatus %@)."
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprache"
+          }
+        }
+      }
+    },
+    "Language model" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprachmodell"
+          }
+        }
+      }
+    },
+    "Last meeting · %@ · %@ min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letztes Meeting · %@ · %@ min"
+          }
+        }
+      }
+    },
+    "last updated %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zuletzt %@"
+          }
+        }
+      }
+    },
+    "Let the AI suggest a title (replaces the current one)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel von der KI vorschlagen lassen (ersetzt den aktuellen)"
+          }
+        }
+      }
+    },
+    "Levels in the mix: if both are about equally loud, the mic gain is right." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pegel im Mix: Sprechen beide etwa gleich laut, passt der Mic-Gain."
+          }
+        }
+      }
+    },
+    "License: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lizenz: %@"
+          }
+        }
+      }
+    },
+    "Loaded models" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geladene Modelle"
+          }
+        }
+      }
+    },
+    "Long meetings that don't fit into the context window are summarized in parts; Tiro then merges the notes with the summary prompt." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lange Meetings, die nicht ins Kontextfenster passen, fasst Tiro in Teilen zusammen und führt die Notizen danach mit dem Zusammenfassungs-Prompt zusammen."
+          }
+        }
+      }
+    },
+    "Looking for agents …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suche Agenten …"
+          }
+        }
+      }
+    },
+    "Looking for the latest release …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuestes Release wird gesucht …"
+          }
+        }
+      }
+    },
+    "Max. length" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max. Länge"
+          }
+        }
+      }
+    },
+    "Max. length per upload: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max. Länge pro Upload: %@"
+          }
+        }
+      }
+    },
+    "may contain errors." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kann Fehler enthalten."
+          }
+        }
+      }
+    },
+    "may contain errors. Also at the top of the Markdown file." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kann Fehler enthalten. Steht auch oben in der Markdown-Datei."
+          }
+        }
+      }
+    },
+    "me" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ich"
+          }
+        }
+      }
+    },
+    "Me (mic)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ich (Mic)"
+          }
+        }
+      }
+    },
+    "Meeting" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting"
+          }
+        }
+      }
+    },
+    "Meeting detected in %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting in %@ erkannt"
+          }
+        }
+      }
+    },
+    "Meeting detection is starting …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting-Erkennung startet …"
+          }
+        }
+      }
+    },
+    "Meeting ended – uploading for final transcription …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting beendet – finale Transkription wird hochgeladen …"
+          }
+        }
+      }
+    },
+    "Meeting in progress · since %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laufendes Meeting · seit %@"
+          }
+        }
+      }
+    },
+    "Meeting name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting-Name"
+          }
+        }
+      }
+    },
+    "Meeting name & attendees from calendar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting-Name & Teilnehmer aus dem Kalender"
+          }
+        }
+      }
+    },
+    "Meeting name (optional)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting-Name (optional)"
+          }
+        }
+      }
+    },
+    "Meeting · %@ · %@ min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting · %@ · %@ min"
+          }
+        }
+      }
+    },
+    "meeting.wav doesn't have the expected WAV format" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "meeting.wav hat kein erwartetes WAV-Format"
+          }
+        }
+      }
+    },
+    "meeting.wav is saved; transcription will continue the next time Tiro starts. Quit anyway?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "meeting.wav ist gesichert; die Transkription wird beim nächsten Start von Tiro fortgesetzt. Trotzdem beenden?"
+          }
+        }
+      }
+    },
+    "meeting.wav no longer exists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "meeting.wav nicht mehr vorhanden"
+          }
+        }
+      }
+    },
+    "meeting.wav: %lld channels/%lld bit not supported" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "meeting.wav: %lld Kanäle/%lld Bit nicht unterstützt"
+          }
+        }
+      }
+    },
+    "Meetings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meetings"
+          }
+        }
+      }
+    },
+    "Menu bar icon not visible" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menüleisten-Symbol nicht sichtbar"
+          }
+        }
+      }
+    },
+    "Mic" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mic"
+          }
+        }
+      }
+    },
+    "Mic gain" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mic-Gain"
+          }
+        }
+      }
+    },
+    "Mic gain: volume of your voice in the mix (1.0 = unchanged). Filter echo: for meetings without headphones – removes the others' voices from your microphone. Both apply from the next recording." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mic-Gain: Lautstärke deiner Stimme im Mix (1.0 = unverändert). Echo filtern: für Meetings ohne Kopfhörer – entfernt die Stimmen der anderen aus deinem Mikrofon. Beides gilt ab der nächsten Aufnahme."
+          }
+        }
+      }
+    },
+    "Mic gain: volume of your voice in the mix (1.0 = unchanged). Filter echo: for meetings without headphones – removes the others' voices from your microphone. Both apply from the next recording. You can see the levels during a recording." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mic-Gain: Lautstärke deiner Stimme im Mix (1.0 = unverändert). Echo filtern: für Meetings ohne Kopfhörer – entfernt die Stimmen der anderen aus deinem Mikrofon. Beides gilt ab der nächsten Aufnahme. Die Pegel siehst du während einer Aufnahme."
+          }
+        }
+      }
+    },
+    "Microphone" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon"
+          }
+        }
+      }
+    },
+    "Microphone access not allowed (System Settings → Privacy & Security → Microphone)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon-Zugriff nicht erlaubt (Systemeinstellungen → Datenschutz → Mikrofon)."
+          }
+        }
+      }
+    },
+    "Microphone not ready yet (%@)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon noch nicht bereit (%@)."
+          }
+        }
+      }
+    },
+    "Minimize" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Dock ablegen"
+          }
+        }
+      }
+    },
+    "Model" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell"
+          }
+        }
+      }
+    },
+    "Model %@ couldn't be downloaded: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell %@ konnte nicht geladen werden: %@"
+          }
+        }
+      }
+    },
+    "Model file not found: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modelldatei nicht gefunden: %@"
+          }
+        }
+      }
+    },
+    "Model folder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modellordner"
+          }
+        }
+      }
+    },
+    "Model list failed (exit %lld): %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modellliste fehlgeschlagen (Exit %lld): %@"
+          }
+        }
+      }
+    },
+    "model missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell fehlt"
+          }
+        }
+      }
+    },
+    "Model “%@” not found" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell „%@“ nicht gefunden"
+          }
+        }
+      }
+    },
+    "Model: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell: %@"
+          }
+        }
+      }
+    },
+    "Models" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modelle"
+          }
+        }
+      }
+    },
+    "Models missing: %@. Tiro downloads them before the first transcription." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlende Modelle: %@. Tiro lädt sie vor der ersten Transkription."
+          }
+        }
+      }
+    },
+    "Models: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modelle: %@"
+          }
+        }
+      }
+    },
+    "Must match the context length the model is loaded with in LM Studio. If the transcript doesn't fit, Tiro summarizes in parts." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muss zur Kontextlänge passen, mit der das Modell in LM Studio geladen ist. Passt das Transkript nicht hinein, fasst Tiro in Teilen zusammen."
+          }
+        }
+      }
+    },
+    "My name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mein Name"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "Name suggestions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Namensvorschläge"
+          }
+        }
+      }
+    },
+    "Names changed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Namen geändert"
+          }
+        }
+      }
+    },
+    "never" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nie"
+          }
+        }
+      }
+    },
+    "new version available" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "neue Version verfügbar"
+          }
+        }
+      }
+    },
+    "no" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nein"
+          }
+        }
+      }
+    },
+    "no answer" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "keine Antwort"
+          }
+        }
+      }
+    },
+    "No API key entered" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein API-Key eingetragen"
+          }
+        }
+      }
+    },
+    "No API key entered for %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein API-Key für %@ eingetragen"
+          }
+        }
+      }
+    },
+    "No API key entered for %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein API-Key für %@ eingetragen."
+          }
+        }
+      }
+    },
+    "No audio input device (mic) available." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Audio-Input-Gerät (Mic) verfügbar."
+          }
+        }
+      }
+    },
+    "No connection (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Verbindung (%@)"
+          }
+        }
+      }
+    },
+    "No default output device found." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Default-Output-Gerät gefunden."
+          }
+        }
+      }
+    },
+    "no free port" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kein freier Port"
+          }
+        }
+      }
+    },
+    "No meeting app open" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Meeting-App geöffnet"
+          }
+        }
+      }
+    },
+    "No model chosen (Settings → AI)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Modell gewählt (Einstellungen → KI)"
+          }
+        }
+      }
+    },
+    "No people yet. They appear as soon as you name speakers in a transcript." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Personen. Sie entstehen, sobald du in einem Transkript Sprecher benennst."
+          }
+        }
+      }
+    },
+    "No release for Macs with Apple silicon found in %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Release für Macs mit Apple Silicon in %@ gefunden."
+          }
+        }
+      }
+    },
+    "No skill installed by Tiro found." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein von Tiro installierter Skill gefunden."
+          }
+        }
+      }
+    },
+    "No speakers detected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Sprecher erkannt"
+          }
+        }
+      }
+    },
+    "No summary yet – create it in the large window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Zusammenfassung – im großen Fenster erstellen"
+          }
+        }
+      }
+    },
+    "No summary yet – it's created automatically as soon as all speakers are named." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Zusammenfassung – sie entsteht automatisch, sobald alle Sprecher benannt sind."
+          }
+        }
+      }
+    },
+    "No summary yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Zusammenfassung."
+          }
+        }
+      }
+    },
+    "No supported agent found." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein unterstützter Agent gefunden."
+          }
+        }
+      }
+    },
+    "No transcript: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Transkript: %@"
+          }
+        }
+      }
+    },
+    "No valid base URL entered" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine gültige Basis-URL eingetragen"
+          }
+        }
+      }
+    },
+    "No voice saved yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Stimme gespeichert"
+          }
+        }
+      }
+    },
+    "No words recognized." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Wörter erkannt."
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keins"
+          }
+        }
+      }
+    },
+    "Not a program" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Programm"
+          }
+        }
+      }
+    },
+    "Not a transcript" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Transkript"
+          }
+        }
+      }
+    },
+    "Not a WAV file: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine WAV-Datei: %@"
+          }
+        }
+      }
+    },
+    "not documented" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nicht dokumentiert"
+          }
+        }
+      }
+    },
+    "not downloaded" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nicht geladen"
+          }
+        }
+      }
+    },
+    "Not found: %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht gefunden: %@."
+          }
+        }
+      }
+    },
+    "not installed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nicht installiert"
+          }
+        }
+      }
+    },
+    "not reported by the server" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vom Server nicht gemeldet"
+          }
+        }
+      }
+    },
+    "Ollama and LM Studio run locally; the model must be installed there. For whole meetings, models with about 7–8 billion parameters or more work well." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ollama und LM Studio laufen lokal; das Modell muss dort installiert sein. Für ganze Meetings eignen sich Modelle ab etwa 7–8 Mrd. Parametern."
+          }
+        }
+      }
+    },
+    "on %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "am %@"
+          }
+        }
+      }
+    },
+    "On this Mac" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf diesem Mac"
+          }
+        }
+      }
+    },
+    "On: as soon as a meeting is running in Webex, Teams or Zoom (microphone and app audio active), recording starts by itself and ends with the meeting. Browser meetings only if turned on in Settings.\nOff: only via the record button." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An: Sobald in Webex, Teams oder Zoom ein Meeting läuft (Mikrofon und Ton der App aktiv), startet die Aufnahme von selbst und endet mit dem Meeting. Browser-Meetings nur, wenn in den Einstellungen eingeschaltet.\nAus: nur über den Aufnahme-Knopf."
+          }
+        }
+      }
+    },
+    "Open Markdown" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown öffnen"
+          }
+        }
+      }
+    },
+    "Open older transcript …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Älteres Transkript öffnen …"
+          }
+        }
+      }
+    },
+    "Open transcript folder in Finder\n%@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript-Ordner im Finder öffnen\n%@"
+          }
+        }
+      }
+    },
+    "Open Transcript …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript öffnen …"
+          }
+        }
+      }
+    },
+    "OpenAI-compatible" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OpenAI-kompatibel"
+          }
+        }
+      }
+    },
+    "optional" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "optional"
+          }
+        }
+      }
+    },
+    "Own GGUF file …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigene GGUF-Datei …"
+          }
+        }
+      }
+    },
+    "Own program · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes Programm · %@"
+          }
+        }
+      }
+    },
+    "Own program: an existing nemo-speech, for example your own build – then Tiro downloads no engine. A different model folder is passed to the pipeline as NEMO_SPEECH_MODEL_DIR; models already downloaded stay in the old folder." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes Programm: ein vorhandenes nemo-speech, z. B. ein eigener Build – dann lädt Tiro keine Engine. Ein anderer Modellordner wird der Pipeline als NEMO_SPEECH_MODEL_DIR übergeben; bereits geladene Modelle bleiben im alten Ordner."
+          }
+        }
+      }
+    },
+    "Own server" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigener Server"
+          }
+        }
+      }
+    },
+    "own version present · %@ – Tiro doesn't change it" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "eigene Version vorhanden · %@ – Tiro ändert sie nicht"
+          }
+        }
+      }
+    },
+    "part %lld/%lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teil %lld/%lld"
+          }
+        }
+      }
+    },
+    "Participants" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teilnehmer"
+          }
+        }
+      }
+    },
+    "Paste" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einsetzen"
+          }
+        }
+      }
+    },
+    "Path of the app unknown." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pfad des Programms unbekannt."
+          }
+        }
+      }
+    },
+    "People" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personen"
+          }
+        }
+      }
+    },
+    "People …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personen …"
+          }
+        }
+      }
+    },
+    "Pipeline folder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pipeline-Ordner"
+          }
+        }
+      }
+    },
+    "Placeholders: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Platzhalter: %@"
+          }
+        }
+      }
+    },
+    "Play" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abspielen"
+          }
+        }
+      }
+    },
+    "Play audio sample" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hörprobe abspielen"
+          }
+        }
+      }
+    },
+    "Play from here" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ab hier abspielen"
+          }
+        }
+      }
+    },
+    "points to another copy of Tiro: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zeigt auf andere Tiro-Kopie: %@"
+          }
+        }
+      }
+    },
+    "Preset" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorlage"
+          }
+        }
+      }
+    },
+    "Previous session is still being transcribed …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorherige Session wird noch final transkribiert …"
+          }
+        }
+      }
+    },
+    "Probably hidden (camera notch or too many icons). Hold down ⌘ to drag it to the right in the menu bar; if needed, allow it in System Settings → Menu Bar. This window opens whenever you launch Tiro again (Spotlight/Finder)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vermutlich verdeckt (Kamera-Notch oder zu viele Symbole). Mit gedrückter ⌘-Taste lässt es sich in der Menüleiste nach rechts ziehen; ggf. unter Systemeinstellungen → Menüleiste erlauben. Dieses Fenster öffnet sich jederzeit, wenn du Tiro erneut startest (Spotlight/Finder)."
+          }
+        }
+      }
+    },
+    "Program" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programm"
+          }
+        }
+      }
+    },
+    "Program not found: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programm nicht gefunden: %@"
+          }
+        }
+      }
+    },
+    "Program: %@ (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programm: %@ (%@)"
+          }
+        }
+      }
+    },
+    "Prompt truncated by the server to %lld tokens" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prompt vom Server auf %lld Tokens gekürzt"
+          }
+        }
+      }
+    },
+    "Provider" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anbieter"
+          }
+        }
+      }
+    },
+    "Quit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beenden"
+          }
+        }
+      }
+    },
+    "Quit Tiro" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro beenden"
+          }
+        }
+      }
+    },
+    "Reading the model list …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modellliste wird gelesen …"
+          }
+        }
+      }
+    },
+    "Ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereit"
+          }
+        }
+      }
+    },
+    "ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bereit"
+          }
+        }
+      }
+    },
+    "Ready – the engine starts when a recording is transcribed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereit – die Engine startet, sobald eine Aufnahme transkribiert wird."
+          }
+        }
+      }
+    },
+    "Recognize speakers by their voice" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprecher an der Stimme erkennen"
+          }
+        }
+      }
+    },
+    "Recognized by voice: %@ (similarity %@). Confirm or change the name." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An der Stimme erkannt: %@ (Ähnlichkeit %@). Bestätigen oder Namen ändern."
+          }
+        }
+      }
+    },
+    "recognized · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "erkannt · %@"
+          }
+        }
+      }
+    },
+    "Record conversation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespräch aufnehmen"
+          }
+        }
+      }
+    },
+    "record manually" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "manuell aufnehmen"
+          }
+        }
+      }
+    },
+    "Record meeting" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting aufnehmen"
+          }
+        }
+      }
+    },
+    "Record meetings automatically" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meetings automatisch aufnehmen"
+          }
+        }
+      }
+    },
+    "Recording" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme"
+          }
+        }
+      }
+    },
+    "Recording (%@, automatic)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme läuft (%@, automatisch)"
+          }
+        }
+      }
+    },
+    "Recording (%@, manual)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme läuft (%@, manuell)"
+          }
+        }
+      }
+    },
+    "Recording couldn't start" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme konnte nicht starten"
+          }
+        }
+      }
+    },
+    "Recording in progress" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme läuft"
+          }
+        }
+      }
+    },
+    "Recording too long for the provider (max. %@)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme zu lang für den Anbieter (max. %@)."
+          }
+        }
+      }
+    },
+    "Recording too long for the provider." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme zu lang für den Anbieter."
+          }
+        }
+      }
+    },
+    "Recordings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahmen"
+          }
+        }
+      }
+    },
+    "Recordings are kept and transcribed later." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahmen bleiben erhalten und werden später transkribiert."
+          }
+        }
+      }
+    },
+    "Records the meeting in %@ (the app's audio and your microphone) until you stop." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimmt das Meeting in %@ auf (Ton der App und dein Mikrofon), bis du stoppst."
+          }
+        }
+      }
+    },
+    "Redo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederholen"
+          }
+        }
+      }
+    },
+    "Regenerate" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu erzeugen"
+          }
+        }
+      }
+    },
+    "Release source" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Release-Quelle"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen"
+          }
+        }
+      }
+    },
+    "Remove engine" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine entfernen"
+          }
+        }
+      }
+    },
+    "Remove engine and models" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine und Modelle entfernen"
+          }
+        }
+      }
+    },
+    "Remove name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name entfernen"
+          }
+        }
+      }
+    },
+    "Remove the local engine?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokale Engine entfernen?"
+          }
+        }
+      }
+    },
+    "Remove the name from the suggestions. Transcripts stay unchanged." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name aus den Vorschlägen löschen. Transkripte bleiben unverändert."
+          }
+        }
+      }
+    },
+    "Remove …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen …"
+          }
+        }
+      }
+    },
+    "Removing model %@ failed: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell %@ konnte nicht gelöscht werden: %@"
+          }
+        }
+      }
+    },
+    "Removing …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird entfernt …"
+          }
+        }
+      }
+    },
+    "Replace" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ersetzen"
+          }
+        }
+      }
+    },
+    "Replace ~/.local/bin/tiro?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "~/.local/bin/tiro ersetzen?"
+          }
+        }
+      }
+    },
+    "Replace …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ersetzen …"
+          }
+        }
+      }
+    },
+    "required" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "erforderlich"
+          }
+        }
+      }
+    },
+    "Reset to default" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf Standard zurücksetzen"
+          }
+        }
+      }
+    },
+    "Restore default" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard wiederherstellen"
+          }
+        }
+      }
+    },
+    "Resuming %lld transcriptions …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Transkriptionen werden nachgeholt …"
+          }
+        }
+      }
+    },
+    "Resuming transcription: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkription wird nachgeholt: %@"
+          }
+        }
+      }
+    },
+    "Retry now" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt nachholen"
+          }
+        }
+      }
+    },
+    "running" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "läuft"
+          }
+        }
+      }
+    },
+    "Runs in zsh (as in Terminal) after every finished transcript. Tiro doesn't wait for it; output and errors go to the log." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läuft nach jedem fertigen Transkript in der zsh (wie im Terminal). Tiro wartet nicht darauf; Ausgabe und Fehler stehen im Log."
+          }
+        }
+      }
+    },
+    "Runs on your Mac – the transcript stays on your computer." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läuft auf deinem Mac – das Transkript bleibt auf dem Rechner."
+          }
+        }
+      }
+    },
+    "Saved automatically · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird automatisch gespeichert · %@"
+          }
+        }
+      }
+    },
+    "Saving failed: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichern fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "Search" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suchen"
+          }
+        }
+      }
+    },
+    "Select All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles auswählen"
+          }
+        }
+      }
+    },
+    "selected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ausgewählt"
+          }
+        }
+      }
+    },
+    "Sent to Ollama as num_ctx. More context needs more memory; a 1–2 hour meeting has about 15,000–30,000 tokens. If the transcript doesn't fit, Tiro summarizes in parts." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird als num_ctx an Ollama geschickt. Mehr Kontext braucht mehr Arbeitsspeicher; ein Meeting von 1–2 Stunden hat etwa 15 000–30 000 Tokens. Passt das Transkript nicht hinein, fasst Tiro in Teilen zusammen."
+          }
+        }
+      }
+    },
+    "Server doesn't respond. Recordings are kept and transcribed later." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server antwortet nicht. Aufnahmen bleiben erhalten und werden später transkribiert."
+          }
+        }
+      }
+    },
+    "Server not checked yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server noch nicht geprüft."
+          }
+        }
+      }
+    },
+    "Server rejects the API key." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server lehnt den API-Key ab."
+          }
+        }
+      }
+    },
+    "Server responds (GET /health)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server antwortet (GET /health)."
+          }
+        }
+      }
+    },
+    "Server URL" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server-URL"
+          }
+        }
+      }
+    },
+    "Session folder: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Session-Ordner: %@"
+          }
+        }
+      }
+    },
+    "Session folders with meeting.wav" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Session-Ordner mit meeting.wav"
+          }
+        }
+      }
+    },
+    "Settings …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen …"
+          }
+        }
+      }
+    },
+    "Settings … (⌘,)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen … (⌘,)"
+          }
+        }
+      }
+    },
+    "shared with %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "gemeinsam mit %@"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Finder zeigen"
+          }
+        }
+      }
+    },
+    "Show in Finder\n%@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Finder zeigen\n%@"
+          }
+        }
+      }
+    },
+    "Show logs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Logs zeigen"
+          }
+        }
+      }
+    },
+    "Show the log file in Finder (each recording also has its own session.log)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Log-Datei im Finder zeigen (jede Aufnahme hat zusätzlich ein session.log)"
+          }
+        }
+      }
+    },
+    "Show the model folder in Finder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modellordner im Finder zeigen"
+          }
+        }
+      }
+    },
+    "Show the voice profile file in Finder\n%@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmprofil-Datei im Finder zeigen\n%@"
+          }
+        }
+      }
+    },
+    "Show Window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenster anzeigen"
+          }
+        }
+      }
+    },
+    "Source: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quelle: %@"
+          }
+        }
+      }
+    },
+    "Speaker %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprecher %lld"
+          }
+        }
+      }
+    },
+    "Speaker diarization" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprechertrennung"
+          }
+        }
+      }
+    },
+    "Speaker names were changed after the summary was created – “Regenerate” applies them" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprechernamen wurden nach dem Erstellen geändert – „Neu erzeugen“ übernimmt sie"
+          }
+        }
+      }
+    },
+    "Speaker separation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprechertrennung"
+          }
+        }
+      }
+    },
+    "Speakers" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprecher"
+          }
+        }
+      }
+    },
+    "Speech recognition" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spracherkennung"
+          }
+        }
+      }
+    },
+    "Start failed (OSStatus %@)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start fehlgeschlagen (OSStatus %@)."
+          }
+        }
+      }
+    },
+    "Starting local engine …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokale Engine startet …"
+          }
+        }
+      }
+    },
+    "Starting the microphone failed: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikrofon-Start fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "starting …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "startet …"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        }
+      }
+    },
+    "Stop" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stopp"
+          }
+        }
+      }
+    },
+    "Stop playback" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anhalten"
+          }
+        }
+      }
+    },
+    "Stop recording" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme stoppen"
+          }
+        }
+      }
+    },
+    "stopped manually" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "manuell gestoppt"
+          }
+        }
+      }
+    },
+    "Storage locations" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speicherorte"
+          }
+        }
+      }
+    },
+    "Suggest title automatically" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel automatisch vorschlagen"
+          }
+        }
+      }
+    },
+    "Suggesting title (%@) …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel wird vorgeschlagen (%@) …"
+          }
+        }
+      }
+    },
+    "Suggesting title …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel wird vorgeschlagen …"
+          }
+        }
+      }
+    },
+    "Summarize" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassen"
+          }
+        }
+      }
+    },
+    "Summary" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung"
+          }
+        }
+      }
+    },
+    "Summary (AI-generated)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung (KI-generiert)"
+          }
+        }
+      }
+    },
+    "Summary (names changed since) – regenerate it in the large window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung (Namen seither geändert) – im großen Fenster neu erzeugen"
+          }
+        }
+      }
+    },
+    "System audio only – %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur Systemaudio – %@"
+          }
+        }
+      }
+    },
+    "System audio: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemaudio: %@"
+          }
+        }
+      }
+    },
+    "taken by %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "belegt durch %@"
+          }
+        }
+      }
+    },
+    "Tap format not readable." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap-Format nicht lesbar."
+          }
+        }
+      }
+    },
+    "Tap is already running." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap läuft bereits."
+          }
+        }
+      }
+    },
+    "Tap not prepared." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap nicht vorbereitet."
+          }
+        }
+      }
+    },
+    "Test with the latest transcript" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit dem letzten Transkript testen"
+          }
+        }
+      }
+    },
+    "The audio thus leaves your computer and your organization – only use this if it's allowed for your meetings and the participants agree. The API key is stored in the keychain. If the service is unreachable, recordings are kept and transcribed later." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Audio verlässt damit deinen Rechner und deine Einrichtung – nur nutzen, wenn das für deine Meetings erlaubt ist und die Teilnehmenden einverstanden sind. Der API-Key liegt im Schlüsselbund. Ist der Dienst nicht erreichbar, bleiben die Aufnahmen erhalten und werden später transkribiert."
+          }
+        }
+      }
+    },
+    "The download is damaged (checksum doesn't match) – nothing was installed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Download ist beschädigt (Prüfsumme stimmt nicht) – nichts wurde installiert."
+          }
+        }
+      }
+    },
+    "The engine doesn't start on this Mac: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Engine startet auf diesem Mac nicht: %@"
+          }
+        }
+      }
+    },
+    "The engine is running (%@) and stops after 2 minutes without work." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Engine läuft (%@) und stoppt nach 2 Minuten ohne Arbeit."
+          }
+        }
+      }
+    },
+    "The engine is starting (loading models)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Engine startet (lädt Modelle)."
+          }
+        }
+      }
+    },
+    "The engine is transcribing right now – please try again afterwards." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Engine transkribiert gerade – bitte danach erneut versuchen."
+          }
+        }
+      }
+    },
+    "The engine reports no models." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Engine meldet keine Modelle."
+          }
+        }
+      }
+    },
+    "The file is moved to the Trash." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei wird in den Papierkorb gelegt."
+          }
+        }
+      }
+    },
+    "The local engine couldn't start: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die lokale Engine konnte nicht starten: %@"
+          }
+        }
+      }
+    },
+    "The local engine didn't get ready within %lld s. Details: engine.log" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die lokale Engine war nach %lld s nicht bereit. Details: engine.log"
+          }
+        }
+      }
+    },
+    "The local engine isn't installed (Settings → Transcription)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die lokale Engine ist nicht installiert (Einstellungen → Transkription)."
+          }
+        }
+      }
+    },
+    "The local engine isn't installed yet (Settings → Transcription → Install)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die lokale Engine ist noch nicht installiert (Einstellungen → Transkription → Installieren)."
+          }
+        }
+      }
+    },
+    "The local engine stopped unexpectedly (exit code %lld). Details: engine.log" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die lokale Engine hat sich unerwartet beendet (Exit-Code %lld). Details: engine.log"
+          }
+        }
+      }
+    },
+    "The local engine stopped unexpectedly (exit code %lld): %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die lokale Engine hat sich unerwartet beendet (Exit-Code %lld): %@"
+          }
+        }
+      }
+    },
+    "The model file is deleted from the model folder. Tiro downloads it again when a transcription needs it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Modelldatei wird aus dem Modellordner gelöscht. Tiro lädt sie erneut, wenn eine Transkription sie braucht."
+          }
+        }
+      }
+    },
+    "The model's context window (taken over when choosing from the list, if the provider reports it). Tiro summarizes longer transcripts in parts." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontextfenster des Modells (wird beim Wählen aus der Liste übernommen, wenn der Anbieter es meldet). Längere Transkripte fasst Tiro in Teilen zusammen."
+          }
+        }
+      }
+    },
+    "The models belong to the pipeline and keep their own licenses. Before the first transcription, Tiro downloads missing models of your selection automatically (the voice fingerprint only with voice recognition on)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Modelle gehören zur Pipeline und behalten ihre eigenen Lizenzen. Vor der ersten Transkription lädt Tiro fehlende Modelle deiner Auswahl automatisch (den Stimmabdruck nur mit eingeschalteter Stimmerkennung)."
+          }
+        }
+      }
+    },
+    "The pipeline offers no model for %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Pipeline bietet kein Modell für %@."
+          }
+        }
+      }
+    },
+    "The pipeline offers no voice fingerprint model – Tiro can't recognize people by their voice, names only via the microphone and by hand." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Pipeline bietet kein Modell für den Stimmabdruck – Tiro kann Personen nicht an der Stimme erkennen, Namen nur über das Mikrofon und von Hand."
+          }
+        }
+      }
+    },
+    "The recording ends here. meeting.wav is saved and will be transcribed the next time Tiro starts. Quit anyway?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Aufnahme endet hier. meeting.wav wird gesichert und beim nächsten Start von Tiro transkribiert. Trotzdem beenden?"
+          }
+        }
+      }
+    },
+    "The recording is sent to %@ for transcription." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Aufnahme wird zur Transkription an %@ gesendet."
+          }
+        }
+      }
+    },
+    "The recording never leaves this Mac." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Aufnahme verlässt diesen Mac nie."
+          }
+        }
+      }
+    },
+    "The release has no checksum file (.sha256)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Release hat keine Prüfsummendatei (.sha256)."
+          }
+        }
+      }
+    },
+    "The saved voices of %lld people will be deleted. Names, transcripts and suggestions stay; the voices are learned again as soon as you confirm names." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Die gespeicherte Stimme von %lld Person wird gelöscht. Namen, Transkripte und Vorschläge bleiben; die Stimmen werden neu gelernt, sobald du wieder Namen bestätigst."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Die gespeicherten Stimmen von %lld Personen werden gelöscht. Namen, Transkripte und Vorschläge bleiben; die Stimmen werden neu gelernt, sobald du wieder Namen bestätigst."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The saved voice of %lld person will be deleted. Names, transcripts and suggestions stay; the voices are learned again as soon as you confirm names."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The saved voices of %lld people will be deleted. Names, transcripts and suggestions stay; the voices are learned again as soon as you confirm names."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "The server has no speaker model loaded (--spk-model)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server hat kein Sprechermodell geladen (--spk-model)"
+          }
+        }
+      }
+    },
+    "The title comes from the AI – click: get a new suggestion" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel stammt von der KI – Klick: neuen Vorschlag holen"
+          }
+        }
+      }
+    },
+    "The transcript is sent to %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Transkript wird an %@ gesendet."
+          }
+        }
+      }
+    },
+    "The voice is stored in the profile of %@ and will be recognized in future meetings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimme ist im Profil von %@ gespeichert und wird künftig wiedererkannt"
+          }
+        }
+      }
+    },
+    "This engine wasn't installed by Tiro – Tiro uses it, but doesn't update or remove it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Engine wurde nicht von Tiro installiert – Tiro nutzt sie, aktualisiert oder entfernt sie aber nicht."
+          }
+        }
+      }
+    },
+    "This Mac" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Mac"
+          }
+        }
+      }
+    },
+    "this Mac" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dieser Mac"
+          }
+        }
+      }
+    },
+    "Tiro" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro"
+          }
+        }
+      }
+    },
+    "Tiro checks automatically every minute." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro prüft automatisch jede Minute."
+          }
+        }
+      }
+    },
+    "Tiro detects Google Meet, Jitsi and Webex/Teams/Zoom in the browser as soon as the browser uses the microphone. That can also be dictation – so it's off by default. All audio of that browser is recorded, including other tabs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Google Meet, Jitsi und Webex/Teams/Zoom im Browser erkennt Tiro, sobald der Browser das Mikrofon nutzt. Das kann auch ein Diktat sein – daher standardmäßig aus. Aufgenommen wird der gesamte Ton dieses Browsers, auch anderer Tabs."
+          }
+        }
+      }
+    },
+    "Tiro installs the NeMo-Speech.cpp engine on this Mac and starts it only to transcribe; it stops after 2 minutes without work. The recording never leaves your Mac – only the engine and its models are downloaded (from GitHub and the models' sources)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro installiert die Engine NeMo-Speech.cpp auf diesem Mac und startet sie nur zum Transkribieren; nach 2 Minuten ohne Arbeit stoppt sie. Die Aufnahme verlässt deinen Mac nie – geladen werden nur die Engine und ihre Modelle (von GitHub und den Quellen der Modelle)."
+          }
+        }
+      }
+    },
+    "Tiro isn't running from the Applications folder (e.g. directly from the DMG). Please move it to /Applications and restart first – otherwise the link and skill will point nowhere." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro läuft nicht aus dem Programme-Ordner (z. B. direkt vom DMG). Bitte erst nach /Programme bewegen und neu starten – sonst zeigen Link und Skill ins Leere."
+          }
+        }
+      }
+    },
+    "tiro list                # recent meetings (JSON)\ntiro show                # latest transcript\ntiro search budget       # full-text search\ntiro summary 2           # AI summary" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tiro list                # letzte Meetings (JSON)\ntiro show                # neuestes Transkript\ntiro search Budget       # Volltextsuche\ntiro summary 2           # KI-Zusammenfassung"
+          }
+        }
+      }
+    },
+    "Tiro only replaces the link – the previous target stays unchanged." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro ersetzt nur den Link – das bisherige Ziel bleibt unverändert erhalten."
+          }
+        }
+      }
+    },
+    "Tiro removes the engine it installed in %@. Downloaded models (%@ in %@) belong to the pipeline and are kept – other programs may use them too." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro entfernt die Engine, die es in %@ installiert hat. Geladene Modelle (%@ in %@) gehören zur Pipeline und bleiben erhalten – auch andere Programme können sie nutzen."
+          }
+        }
+      }
+    },
+    "Tiro sends the finished transcript to a language model and gets back a short title and a summary with decisions and action items. Transcription never depends on it – errors only show up in the menu." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiro schickt das fertige Transkript an ein Sprachmodell und bekommt einen kurzen Titel und eine Zusammenfassung mit Entscheidungen und Aufgaben zurück. Die Transkription hängt nie davon ab – Fehler stehen nur im Menü."
+          }
+        }
+      }
+    },
+    "Tiro splits longer recordings at quiet spots and puts the transcript back together. Without voice recognition, the speakers of each part get their own numbers – then assign names by hand." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Längere Aufnahmen teilt Tiro an leisen Stellen und setzt das Transkript wieder zusammen. Ohne Stimmerkennung bekommen die Sprecher jedes Teils eigene Nummern – Namen dann von Hand zuordnen."
+          }
+        }
+      }
+    },
+    "Tiro suggests names you have given to speakers again later. With voice recognition on, Tiro also remembers the voice for each confirmed name and recognizes the person in later meetings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Namen, die du Sprechern gegeben hast, schlägt Tiro später wieder vor. Ist die Stimmerkennung an, merkt sich Tiro zu jedem bestätigten Namen auch die Stimme und erkennt die Person in späteren Meetings."
+          }
+        }
+      }
+    },
+    "tiro – find and read meeting transcripts from the Tiro app (read-only).\n\nCommands:\n  tiro list [-n 10] [-q TEXT] [--all]   meetings, newest first (JSON); -n 0 = all\n  tiro show [REF]                       transcript as Markdown (first line: header, “ich = <name>” is you)\n  tiro info [REF]                       metadata of a meeting (JSON)\n  tiro path [REF]                       only the path to the Markdown transcript\n  tiro summary [REF] [--json]           AI summary, if available (otherwise error, exit 3)\n  tiro search TEXT [-n 20] [--in REF]   full-text search in the transcripts (JSON); -n 0 = all\n  tiro --version\n\nREF (default: the newest meeting with a transcript):\n  1, 2, 3 …          1 = newest, 2 = second newest, …\n  2026-12-08         newest meeting of that day\n  session folder     e.g. 2026-12-08_16-36_webex\n  text               part of the title, the session or a speaker name\n\nErrors are written to stderr as JSON ({\"error\": …}), exit code ≠ 0.\nFolders: as set in Tiro; TIRO_MEETINGS=<folder[:folder]> overrides them.\n" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tiro – Meeting-Transkripte der Tiro-App finden und lesen (nur lesen).\n\nBefehle:\n  tiro list [-n 10] [-q TEXT] [--all]   Meetings, neuestes zuerst (JSON); -n 0 = alle\n  tiro show [REF]                       Transkript als Markdown (erste Zeile: Kopf mit „ich = <Name>“)\n  tiro info [REF]                       Metadaten eines Meetings (JSON)\n  tiro path [REF]                       nur der Pfad zum Markdown-Transkript\n  tiro summary [REF] [--json]           KI-Zusammenfassung, falls vorhanden (sonst Fehler, Exit 3)\n  tiro search TEXT [-n 20] [--in REF]   Volltextsuche in den Transkripten (JSON); -n 0 = alle\n  tiro --version\n\nREF (Standard: das neueste Meeting mit Transkript):\n  1, 2, 3 …          1 = neuestes, 2 = vorletztes, …\n  2026-12-08         neuestes Meeting dieses Tages\n  Session-Ordner     z. B. 2026-12-08_16-36_webex\n  Text               Teil des Titels, der Session oder eines Sprechernamens\n\nFehler stehen als JSON auf stderr ({\"error\": …}), Exit-Code ≠ 0.\nOrdner: wie in Tiro eingestellt; TIRO_MEETINGS=<Ordner[:Ordner]> überschreibt sie.\n"
+          }
+        }
+      }
+    },
+    "Title" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel"
+          }
+        }
+      }
+    },
+    "Title & summary with AI" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel & Zusammenfassung mit KI"
+          }
+        }
+      }
+    },
+    "Title: right after the transcript, only if the meeting has no name yet (calendar or typed). Summary: right after the transcript if all speakers are named – otherwise as soon as the last speaker has a name. If names change later, the large window offers “Regenerate”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel: direkt nach dem Transkript, nur wenn das Meeting noch keinen Namen hat (Kalender oder getippt). Zusammenfassung: direkt nach dem Transkript, wenn alle Sprecher benannt sind – sonst, sobald der letzte Sprecher einen Namen hat. Ändern sich Namen später, bietet das große Fenster „Neu erzeugen“ an."
+          }
+        }
+      }
+    },
+    "today %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "heute %@"
+          }
+        }
+      }
+    },
+    "tokens" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tokens"
+          }
+        }
+      }
+    },
+    "Transcribed in %lld parts – without voice recognition, each part has its own speaker numbers. Please give the same people the same names." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In %lld Teilen transkribiert – ohne Stimmerkennung hat jeder Teil eigene Sprechernummern. Gleiche Personen bitte gleich benennen."
+          }
+        }
+      }
+    },
+    "Transcribing on this Mac: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkription auf diesem Mac: %@"
+          }
+        }
+      }
+    },
+    "Transcribing part %lld/%lld: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkription Teil %lld/%lld: %@"
+          }
+        }
+      }
+    },
+    "Transcribing · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird transkribiert · %@"
+          }
+        }
+      }
+    },
+    "Transcript" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript"
+          }
+        }
+      }
+    },
+    "Transcript %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript %@"
+          }
+        }
+      }
+    },
+    "Transcript & timeline in the large window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript & Zeitleiste im großen Fenster"
+          }
+        }
+      }
+    },
+    "Transcript folder not reachable – will retry when saving." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript-Ordner nicht erreichbar – wird beim Speichern erneut versucht."
+          }
+        }
+      }
+    },
+    "Transcript folder not writable – saved in %@/" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript-Ordner nicht beschreibbar – gespeichert in %@/"
+          }
+        }
+      }
+    },
+    "Transcript not readable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript nicht lesbar"
+          }
+        }
+      }
+    },
+    "Transcript not readable: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript nicht lesbar: %@"
+          }
+        }
+      }
+    },
+    "Transcript ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript fertig"
+          }
+        }
+      }
+    },
+    "Transcript ready – %lld speakers still open" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript fertig – %lld Sprecher noch offen"
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Transcript ready – %lld speaker still open"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Transcript ready – %lld speakers still open"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Transcript ready: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript fertig: %@"
+          }
+        }
+      }
+    },
+    "Transcription" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkription"
+          }
+        }
+      }
+    },
+    "Transcription failed (%@): %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkription fehlgeschlagen (%@): %@"
+          }
+        }
+      }
+    },
+    "Transcripts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkripte"
+          }
+        }
+      }
+    },
+    "UID of the default output not readable." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UID des Default-Outputs nicht lesbar."
+          }
+        }
+      }
+    },
+    "Undo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Widerrufen"
+          }
+        }
+      }
+    },
+    "unexpected answer" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unerwartete Antwort"
+          }
+        }
+      }
+    },
+    "Unexpected model list from the engine: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unerwartete Modellliste von der Engine: %@"
+          }
+        }
+      }
+    },
+    "Unexpected response" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unerwartete Antwort"
+          }
+        }
+      }
+    },
+    "Unknown WAV format (no Tiro header)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekanntes WAV-Format (kein Tiro-Header)."
+          }
+        }
+      }
+    },
+    "Unpacking …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird entpackt …"
+          }
+        }
+      }
+    },
+    "unreachable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nicht erreichbar"
+          }
+        }
+      }
+    },
+    "Update" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren"
+          }
+        }
+      }
+    },
+    "Update to %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf %@ aktualisieren"
+          }
+        }
+      }
+    },
+    "Use an existing nemo-speech, for example a developer build – Tiro then downloads no engine" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein vorhandenes nemo-speech verwenden, z. B. einen Entwickler-Build – Tiro lädt dann keine Engine"
+          }
+        }
+      }
+    },
+    "Use own program …" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes Programm verwenden …"
+          }
+        }
+      }
+    },
+    "Use the engine downloaded by Tiro again" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wieder die von Tiro geladene Engine verwenden"
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version"
+          }
+        }
+      }
+    },
+    "View the summary in the large window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenfassung im großen Fenster ansehen"
+          }
+        }
+      }
+    },
+    "Voice fingerprint" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmabdruck"
+          }
+        }
+      }
+    },
+    "Voice from %lld meetings" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Stimme aus %lld Meeting"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Stimme aus %lld Meetings"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Voice from %lld meeting"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Voice from %lld meetings"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Voice profiles are biometric data: they stay on this Mac and are never uploaded. Anyone who is recognized should agree to it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmprofile sind biometrische Daten: Sie bleiben auf diesem Mac und werden nie hochgeladen. Wer erkannt wird, sollte einverstanden sein."
+          }
+        }
+      }
+    },
+    "Voice recognition" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmerkennung"
+          }
+        }
+      }
+    },
+    "Voice recognition isn't available with %@ (no voice embeddings)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit %@ ist die Stimmerkennung nicht verfügbar (keine Stimm-Embeddings)"
+          }
+        }
+      }
+    },
+    "Voice recognition not available with %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmerkennung mit %@ nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Voice recognition: no speaker model loaded" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimmerkennung: kein Sprechermodell geladen"
+          }
+        }
+      }
+    },
+    "WAV format not supported (16-bit PCM only)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WAV-Format nicht unterstützt (nur 16 Bit PCM)"
+          }
+        }
+      }
+    },
+    "WAV without data chunk: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WAV ohne data-Chunk: %@"
+          }
+        }
+      }
+    },
+    "Where the pipeline keeps its models (NEMO_SPEECH_MODEL_DIR)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wo die Pipeline ihre Modelle ablegt (NEMO_SPEECH_MODEL_DIR)"
+          }
+        }
+      }
+    },
+    "Who spoke when – click: listen from here" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wer wann gesprochen hat – Klick: ab hier anhören"
+          }
+        }
+      }
+    },
+    "Who spoke when – click: open the large window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wer wann gesprochen hat – Klick: großes Fenster"
+          }
+        }
+      }
+    },
+    "Window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenster"
+          }
+        }
+      }
+    },
+    "with %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mit %@"
+          }
+        }
+      }
+    },
+    "With the skill “%@”, agents like Claude Code or Codex can read your transcripts – for example to answer “What did we decide in the last meeting?” or to work through your action items from a meeting with you. They only read, via the tiro command; Tiro doesn't send anything anywhere – what the agent does with the content depends on the agent." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit dem Skill „%@“ können Agenten wie Claude Code oder Codex deine Transkripte lesen – zum Beispiel „Was haben wir im letzten Meeting entschieden?“ beantworten oder deine Aufgaben aus einem Meeting mit dir abarbeiten. Sie lesen nur, über den Befehl tiro; Tiro schickt dabei nichts irgendwohin – was der Agent mit dem Inhalt macht, hängt von ihm ab."
+          }
+        }
+      }
+    },
+    "Without a speaker model (--spk-model), Tiro can't recognize people by their voice – names only via the microphone and by hand." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Sprechermodell (--spk-model) erkennt Tiro Personen nicht an der Stimme – Namen nur über das Mikrofon und von Hand."
+          }
+        }
+      }
+    },
+    "Word timestamps" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wort-Zeitstempel"
+          }
+        }
+      }
+    },
+    "yes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ja"
+          }
+        }
+      }
+    },
+    "yesterday %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "gestern %@"
+          }
+        }
+      }
+    },
+    "Your name – change it in Settings → General" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Name – änderbar unter Einstellungen → Allgemein"
+          }
+        }
+      }
+    },
+    "Your voice profiles were learned with a different voice fingerprint model. They only match recordings transcribed with the same model – people are recognized again once you confirm their names in new transcripts." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Stimmprofile wurden mit einem anderen Modell für den Stimmabdruck gelernt. Sie passen nur zu Aufnahmen, die mit demselben Modell transkribiert wurden – Personen werden wieder erkannt, sobald du ihre Namen in neuen Transkripten bestätigst."
+          }
+        }
+      }
+    },
+    "{transcript} transcript as “[mm:ss] Name: Text” · {title} meeting name · {date} date and time · {duration} duration · {participants} speakers (your own marked “(me)”) · {myName} my name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{transcript} Transkript als „[mm:ss] Name: Text“ · {title} Meeting-Name · {date} Datum und Uhrzeit · {duration} Dauer · {participants} Sprecher (eigener mit „(me)“) · {myName} Mein Name"
+          }
+        }
+      }
+    },
+    "~/.local/bin isn't in the PATH of your login shell (%@). Run this once in Terminal, then open a new window:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "~/.local/bin ist nicht im PATH deiner Login-Shell (%@). Einmal im Terminal ausführen, dann ein neues Fenster öffnen:"
+          }
+        }
+      }
+    },
+    "~/.local/bin/tiro is a folder – Tiro won't replace it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "~/.local/bin/tiro ist ein Ordner – Tiro ersetzt ihn nicht."
+          }
+        }
+      }
+    },
+    "~/.local/bin/tiro is taken by %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "~/.local/bin/tiro ist belegt durch %@."
+          }
+        }
+      }
+    },
+    "~/.local/bin/tiro isn't a link from Tiro – leaving it unchanged." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "~/.local/bin/tiro ist kein Link von Tiro – bleibt unverändert."
+          }
+        }
+      }
+    },
+    "“%@” isn't a Tiro transcript (the words with timestamps are missing). Choose the .json next to the .md with the same name – not meta.json or speaker-embeddings.json." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ ist kein Tiro-Transkript (es fehlen die Wörter mit Zeitstempeln). Gewählt werden muss die .json, die neben der gleichnamigen .md liegt – nicht meta.json oder speaker-embeddings.json."
+          }
+        }
+      }
+    },
+    "“tiro” command in Terminal" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehl „tiro“ im Terminal"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
