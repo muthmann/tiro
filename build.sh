@@ -1,6 +1,6 @@
 #!/bin/bash
 # Baut die App (Release) und assembliert dist/<APP_NAME>.app:
-# Bundle + Info.plist + Sparkle.framework + Signierung.
+# Bundle + Info.plist + Icon + Sparkle.framework + Signierung.
 #
 # Konfiguration: app.env (eingecheckt) und optional release.env (gitignored, s. release.env.example).
 # Ohne release.env entsteht ein ad-hoc signierter Build; Auto-Updates nur mit ENABLE_UPDATES=1.
@@ -54,6 +54,17 @@ LOCALIZATION_KEYS="	<key>CFBundleDevelopmentRegion</key>
 	<array>$(for lang in $LOCALIZATIONS; do printf '\n\t\t<string>%s</string>' "$lang"; done)
 	</array>"
 
+# App-Icon: Assets/AppIcon.png (1024 × 1024, transparent, Körper 824 px im macOS-Raster)
+# → AppIcon.icns mit allen Größen.
+ICONSET="$(mktemp -d)/AppIcon.iconset"
+mkdir -p "$ICONSET"
+for size in 16 32 128 256 512; do
+	sips -z $size $size Assets/AppIcon.png --out "$ICONSET/icon_${size}x${size}.png" >/dev/null
+	sips -z $((size * 2)) $((size * 2)) Assets/AppIcon.png --out "$ICONSET/icon_${size}x${size}@2x.png" >/dev/null
+done
+iconutil -c icns "$ICONSET" -o "$RES/AppIcon.icns"
+rm -rf "$(dirname "$ICONSET")"
+
 # Sparkle einbetten. Die XPC-Services braucht nur eine Sandbox-App → weglassen.
 ditto "$BIN_DIR/Sparkle.framework" "$APP/Contents/Frameworks/Sparkle.framework"
 rm -rf "$APP/Contents/Frameworks/Sparkle.framework/XPCServices" \
@@ -92,6 +103,8 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 	<string>$EXECUTABLE</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
 $LOCALIZATION_KEYS
 	<!-- Sparkle vergleicht CFBundleVersion → bei jedem Release erhöhen (VERSION-Datei) -->
 	<key>CFBundleShortVersionString</key>

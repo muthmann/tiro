@@ -1,3 +1,5 @@
+<img src="Assets/AppIcon.png" width="128" alt="Tiro app icon" align="right">
+
 # Tiro
 
 _Named after Marcus Tullius Tiro, Cicero's secretary, who took down his speeches and invented one of the first shorthand systems._
@@ -272,7 +274,7 @@ Requires Xcode with Swift 6 (developed with Xcode 27 / Swift 6.4); `build.sh` us
 git clone https://github.com/muthmann/tiro.git && cd tiro
 swift build          # debug build; the binary also works as the CLI
 swift test           # unit tests (parsing, chunking, CLI, AI, agent installer, local engine, localization)
-./build.sh           # release build → dist/Tiro.app (bundle, Info.plist, Sparkle, localizations, signing)
+./build.sh           # release build → dist/Tiro.app (bundle, Info.plist, icon, Sparkle, localizations, signing)
 open dist/Tiro.app
 ```
 
